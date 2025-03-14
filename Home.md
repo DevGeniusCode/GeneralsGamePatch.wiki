@@ -1,1 +1,1 @@
-Welcome to the GeneralsGamePatch wiki!
+Welcome to the new GeneralsGamePatch wiki!
