@@ -4,7 +4,7 @@
 ## Asset
 - Art
   - Models
-    - [a](Art/w3d/3dsmax/readme)
+    - [a](readme)
   - Textures
     - [Cameo Sizes](Art/cameo_sizes.md)
 
